@@ -1,0 +1,82 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "cardNumber": "4532 1234 5678 9010",
+      "cardholderName": "JUAN PÉREZ GARCÍA",
+      "expiryDate": "12/26",
+      "cvv": "123",
+      "cardType": "Visa",
+      "color": "#1e40af",
+      "gradient": "linear-gradient(135deg, #1e40af 0%, #3b82f6 100%)",
+      "balance": 5420.5,
+      "cardStatus": "active",
+      "issueDate": "01/2022"
+    },
+    {
+      "id": 2,
+      "cardNumber": "5425 2334 3010 9876",
+      "cardholderName": "MARÍA LÓPEZ RUIZ",
+      "expiryDate": "08/27",
+      "cvv": "456",
+      "cardType": "Mastercard",
+      "color": "#dc2626",
+      "gradient": "linear-gradient(135deg, #dc2626 0%, #ef4444 100%)",
+      "balance": 12350.75,
+      "cardStatus": "active",
+      "issueDate": "03/2023"
+    },
+    {
+      "id": 3,
+      "cardNumber": "3782 822463 10005",
+      "cardholderName": "CARLOS SÁNCHEZ MORALES",
+      "expiryDate": "05/25",
+      "cvv": "789",
+      "cardType": "American Express",
+      "color": "#059669",
+      "gradient": "linear-gradient(135deg, #059669 0%, #10b981 100%)",
+      "balance": 8750,
+      "cardStatus": "active",
+      "issueDate": "06/2021"
+    },
+    {
+      "id": 4,
+      "cardNumber": "6011 1111 1111 1117",
+      "cardholderName": "ANA MARTÍNEZ VEGA",
+      "expiryDate": "03/26",
+      "cvv": "321",
+      "cardType": "Discover",
+      "color": "#7c3aed",
+      "gradient": "linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%)",
+      "balance": 3200.25,
+      "cardStatus": "blocked",
+      "issueDate": "11/2022"
+    },
+    {
+      "id": 5,
+      "cardNumber": "4532 8899 7766 5544",
+      "cardholderName": "PEDRO GONZÁLEZ DÍAZ",
+      "expiryDate": "09/28",
+      "cvv": "654",
+      "cardType": "Visa",
+      "color": "#ea580c",
+      "gradient": "linear-gradient(135deg, #ea580c 0%, #f97316 100%)",
+      "balance": 15800.9,
+      "cardStatus": "active",
+      "issueDate": "01/2024"
+    },
+    {
+      "id": 6,
+      "cardNumber": "5425 9988 7766 5432",
+      "cardholderName": "LAURA FERNÁNDEZ RAMOS",
+      "expiryDate": "11/27",
+      "cvv": "987",
+      "cardType": "Mastercard",
+      "color": "#0891b2",
+      "gradient": "linear-gradient(135deg, #0891b2 0%, #06b6d4 100%)",
+      "balance": 6900.4,
+      "cardStatus": "active",
+      "issueDate": "07/2023"
+    }
+  ]
+}
