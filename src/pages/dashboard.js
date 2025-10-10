@@ -410,7 +410,8 @@ const styles = {
         border: '2px solid #e5e7eb',
         borderRadius: '10px',
         outline: 'none',
-        transition: 'border 0.3s ease'
+        transition: 'border 0.3s ease',
+        color: '#9B5DE0'
     },
     select: {
         padding: '12px 16px',
@@ -565,7 +566,7 @@ const styles = {
         padding: '8px',
         borderRadius: '6px',
         fontSize: '14px',
-        color: '#1f2937',
+        color: '#9B5DE0',
         width: '100%'
     },
     editActions: {
